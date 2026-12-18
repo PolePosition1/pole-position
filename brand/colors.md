@@ -47,9 +47,6 @@ Always decorative (`aria-hidden`). Keep it crisp and flat; never tilt or wave it
 | Magenta | `#FF2BD6` | Page glow, hairline. Never a fill, never text. |
 | Cyan | `#00E7FF` | Page glow, hairline, one neon edge per screen; "podium hit" on the scorecard. |
 
-Cyan is electric neon. It is never the muted luxury teal of WhiskeyRiverMedia,
-and never a surface fill.
-
 ### Signals
 | Token | Hex | Means |
 |---|---|---|
@@ -76,8 +73,3 @@ and never a surface fill.
 - One neon edge per screen at most.
 - Small text in Muted or White only. Faded Muted (70% or less) is decoration, not text.
 
-## Not WhiskeyRiverMedia
-Both brands use gold. WRM is antique/mustard gold + AMG teal + carbon, Playfair.
-Pole Position is midnight + **checkered flag** + gold + electric neon, Rajdhani.
-The checkered flag and the neon glow are the separators. Never pair PP gold with
-a muted teal.

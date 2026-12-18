@@ -16,7 +16,7 @@ This is a **skill game, not gambling**: never use bet/odds/wager language.
 Night-race motorsport. **Midnight surfaces, gold as the win, the checkered flag as
 the signature, electric magenta/cyan neon as light only** (glows and hairlines).
 Premium and restrained: mostly midnight, a little gold, a flash of neon.
-NOT casino, NOT generic SaaS, NOT WhiskeyRiverMedia's muted teal.
+NOT casino, NOT generic SaaS.
 
 ## Colors (use these exact hex)
 - Background **Midnight** `#05060A` · Secondary **Pitlane** `#0B0F17` · Card **Panel** `#101525` · Hover **Panel Soft** `#151B2B` · Border `#252C40`
@@ -54,7 +54,6 @@ Race control crossed with a cocky rival. Second person, present tense, short.
 any real driver/team logo or likeness in branded creative.**
 
 ## Hard don'ts
-- No muted/luxury teal (that's WhiskeyRiverMedia). Cyan here is electric neon light only.
 - No casino/betting tropes (chips, dice, slot reels, green felt).
 - No emoji as icons in product UI.
 - Don't let everything glow. One neon edge per screen; gold is earned.

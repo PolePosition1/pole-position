@@ -43,13 +43,6 @@ never gambling.
 4. **Neon is light, not paint.** Magenta and cyan as glows and hairlines only.
 5. **Numbers are mono and tabular; the model is the rival; skill, not gambling.** No bet/odds/wager, ever.
 
-## Relationship to WhiskeyRiverMedia
-Pole Position is **its own brand**, not a WRM sub-brand. Both use gold, so keep them
-distinct: WRM is **antique/mustard gold + AMG teal + carbon**, Playfair luxury type.
-Pole Position is **midnight + checkered flag + gold + electric neon**, Rajdhani
-type. The checkered flag and the neon glow are the separators. Cyan in PP is
-electric light only; never pair PP gold with a muted teal.
-
 ## Versioning
 Tokens are versioned in `tokens.json` (`v2.0.0`, "Midnight + Checkered", matched
 to the live app). When a core value changes, bump the version and update `tokens.css` +

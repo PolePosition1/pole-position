@@ -25,7 +25,7 @@ motif; don't put it in product UI.
 - Minimum size: wordmark **24px** tall on screen. Favicon is legible at 16px.
 
 ## Misuse: never
-- Recolor outside the three variants (no purple, no teal, no gradient fills).
+- Recolor outside the three variants (no gradient fills).
 - Add drop shadows, bevels, outlines or glows to the wordmark.
 - Stretch, condense, rotate or re-space the letters.
 - Place on a busy photo without a Midnight scrim behind it.

@@ -1,77 +1,83 @@
-# Color — "Champion" system
+# Color — v2 "Midnight + Checkered"
 
-Pole Position lives on black and is built from its logo: **champion gold +
-checkered flag + speed red.** Gold is winning. The checkered flag is the finish
-and the whole premise. Red is speed and urgency. One signature (gold), one motif
-(checkered), one accent (red), plus green strictly as the "correct" signal.
+Pole Position lives on midnight. **Gold is the win.** The **checkered flag** is
+the signature. Magenta and cyan are neon light, used only as glows and hairlines.
+Red marks the model and the lock; green marks a correct call.
 
-## The signature: Champion Gold
-Gold `#E9B23A` is pole, podium, P1, the winner, the primary action. It's lifted
-straight from the metallic gold in the logo (highlight `#FFE6A8` → core `#E9B23A`
-→ bronze `#B8780F`). Gold carries the brand on its own; nothing else does.
+Values match the live app (`pole-position-app`: `tailwind.config.ts` +
+`app/globals.css`). `tokens.json` is the source of truth.
 
 ## Palette
 
 ### Surfaces
 | Token | Hex | Use |
 |---|---|---|
-| Lights Out | `#0B0D12` | Primary background. Near-neutral racing black. |
-| Carbon | `#15171E` | Cards, sheets, nav. |
-| Pit Wall | `#1F222B` | Inputs, hover fills, secondary surfaces. |
-| Line | `#2C313C` | Borders, dividers, hairlines. |
+| Midnight | `#05060A` | Page background. App theme-color. |
+| Pitlane | `#0B0F17` | Secondary surface: nav pills, recessed areas. |
+| Panel | `#101525` | Cards, rows, pick slots. |
+| Panel Soft | `#151B2B` | Hover fills, insets. |
+| Border | `#252C40` | Borders, dividers, hairlines. |
 
-### Checkered flag (motif)
+### Checkered flag (the signature)
 | Token | Hex | Use |
 |---|---|---|
-| Flag White | `#FFFFFF` | Light square of the checker. |
-| Flag Black | `#0A0A0A` | Dark square of the checker (pure black, distinct from surfaces). |
+| Flag White | `#F4F7FB` | Light square. |
+| Flag Black | `#0A0A0A` | Dark square. Distinct from Midnight so the pattern reads. |
 
-The checkered flag is the brand's signature texture — finish line, the grid, the
-logo's own fill. Use it as an edge band, a header strip, a section break, or a
-masked fill behind a number. Keep it crisp; never tilt it into illegibility.
+Approved placements, and only these (add one by updating `tokens.json` first):
+1. **Page top band:** 8px, above the neon hairline, every page.
+2. **Page bottom band:** 8px, faded at both ends, every page.
+3. **Race hero:** checkered fade on the right edge of the race photo (16px squares, 55%).
+4. **Locked pick:** 6px strip across the top of the "You're on the grid" card.
+5. **Leaderboard:** 6px left edge on the P1 row; flag icon in the win badges.
+Plus the drawn **flag icon** on Submit / Lock buttons in place of the 🏁 emoji.
 
-### Champion Gold (signature)
+Always decorative (`aria-hidden`). Keep it crisp and flat; never tilt or wave it.
+
+### Gold (the win)
 | Token | Hex | Use |
 |---|---|---|
-| Gold 200 | `#FFE6A8` | Highlight; gold text & links **on dark**. |
-| Gold 400 | `#F4CB6A` | Light gold, secondary accents. |
-| Gold 500 | `#E9B23A` | **Primary.** CTAs, P1/winner, the glow. |
-| Gold 700 | `#B8780F` | Bronze shadow; pressed/hover on gold fills. |
-| Gold 900 | `#3D2A07` | Subtle tinted fills, chips. |
+| Gold 200 | `#F2D383` | Highlight; first stop of the gold gradient. |
+| Gold 500 | `#D6A84F` | **Primary.** P1, pole, CTAs, active nav, "POLE" in the wordmark. |
+| Gold 700 | `#8D6424` | Deep gold; last stop of the gradient. |
 
-### Speed Red (accent / lock / danger / the model)
+### Neon (glows and hairlines only)
+| Token | Hex | Use |
+|---|---|---|
+| Magenta | `#FF2BD6` | Page glow, hairline. Never a fill, never text. |
+| Cyan | `#00E7FF` | Page glow, hairline, one neon edge per screen; "podium hit" on the scorecard. |
+
+Cyan is electric neon. It is never the muted luxury teal of WhiskeyRiverMedia,
+and never a surface fill.
+
+### Signals
 | Token | Hex | Means |
 |---|---|---|
-| Red 500 | `#E00000` | Speed accent, lock-in, DNF, danger, the model. The logo's hot red. |
-| Red Orange | `#FF3B00` | Speed-streak **gradient endpoint only** — never a standalone fill. |
-| Red 400 / 700 | `#FF5A4D` / `#A60000` | Text-on-dark / pressed. |
-
-### Go Green (functional success — correct picks only)
-| Token | Hex | Use |
-|---|---|---|
-| Green 500 | `#00E676` | Correct pick, leaderboard climb. **Functional only**, not a brand color. |
-| Green 400 / 700 | `#5CFFA8` / `#00B85E` | Text-on-dark / pressed. |
+| Danger | `#FF3B4A` | The model, lock, errors, DNF. 5.2:1 on Panel, fine for small text. |
+| Success | `#40FFB0` | Correct pick, climb. Functional only. |
 
 ### Text
-| Token | Hex | Use | Min size |
-|---|---|---|---|
-| Primary | `#FFFFFF` | Headlines, key numbers | any |
-| Secondary (Ghost) | `#E8EAED` | Body copy | any |
-| Muted | `#9AA3AF` | Captions | any |
-| Faint | `#5A626E` | Labels, disabled | **18px+ only** |
+| Token | Hex | Use |
+|---|---|---|
+| White | `#F4F7FB` | Headlines, body, key numbers. |
+| Chrome | `#C7CDD8` | Secondary emphasis. |
+| Muted | `#8B95AA` | Captions, labels. 6.0:1 on Panel. Don't fade it further for text people must read. |
+| Wordmark Silver | `#EDEFF3` | "POSITION" in the gold-silver wordmark only. |
 
 ### Gradients
-- **Gold** `linear-gradient(135deg,#FFE6A8→#E9B23A→#B8780F)` — the metallic sheen from the logo. Primary CTA fills, P1/winner, hero lockups.
-- **Speed** `linear-gradient(135deg,#FF3B00→#E00000)` — motion/urgency accents. Sparingly.
+- **Gold** `linear-gradient(135deg, #F2D383 0%, #D6A84F 48%, #8D6424 100%)`: primary CTA pill, Midnight label, bold.
+- **Card** `linear-gradient(180deg, rgba(16,21,37,.96), rgba(11,15,23,.94))`: premium card surface.
+- **Hairline** magenta → gold → cyan at 60–70%: the 1px line under the top checkered band.
+- **Page** faint magenta (top left) and cyan (top right) glows over Midnight.
 
-## Contrast & usage rules
-- Body text is **Ghost** or **Muted** on Lights Out — both clear AA.
-- **Gold buttons:** fill `#E9B23A`, label **black `#0B0D12`, bold** (gold is bright — dark text reads best). Hover → `#B8780F` or darken 8%.
-- Gold text on dark at small sizes: use **Gold 200 `#FFE6A8`** for legibility; `#E9B23A` is fine for headings and large numerals.
-- Pair red and green with a shape/icon, never color alone (colorblind safety): red + lock, green + check.
+## Rules
+- Gold is earned: P1, the win, the one primary action per screen.
+- Pair red and green with a shape or word, never color alone.
+- One neon edge per screen at most.
+- Small text in Muted or White only. Faded Muted (70% or less) is decoration, not text.
 
-## The 60 / 30 / 10
-- **60%** Lights Out + Carbon (black canvas).
-- **30%** text + Line + checkered motif + neutral UI.
-- **10%** Gold — the win. A flash of red/green only as signals.
-Gold should feel earned. When everything glows gold, nothing does.
+## Not WhiskeyRiverMedia
+Both brands use gold. WRM is antique/mustard gold + AMG teal + carbon, Playfair.
+Pole Position is midnight + **checkered flag** + gold + electric neon, Rajdhani.
+The checkered flag and the neon glow are the separators. Never pair PP gold with
+a muted teal.

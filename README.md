@@ -17,15 +17,15 @@ merch, decks — references this repo so it stays on brand.
 │   ├── tailwind.preset.js    ← Tailwind preset
 │   ├── colors.md  ·  typography.md  ·  voice-and-tone.md  ·  logo.md  ·  components.md
 ├── assets/
-│   ├── logos/pole-position-logo.png   ← the primary mark
+│   ├── logos/wordmark-*.svg, favicon.svg  ← the wordmark (gold-silver is default)
 │   └── fonts · icons · social
 ├── templates/
 └── _inspiration-local/       ← mood board, LOCAL ONLY (gitignored — driver/team IP)
 ```
 
 ## The identity in one line
-Black canvas, **champion gold** (winning / pole / P1), **checkered-flag** texture,
-**speed red** accent — all derived from the logo. Saira / Inter / JetBrains Mono type.
+Midnight canvas, **gold** for the win (pole / P1), the **checkered flag** as the
+signature, electric magenta/cyan neon as light only. Rajdhani / Inter / IBM Plex Mono type.
 
 ## How to use this with Claude Design
 
@@ -54,7 +54,8 @@ the GitHub website, simply don't drag that folder in.
 `tailwind.preset.js` in the same commit, and bump the version. The three must agree.
 
 ## Status
-**v1.1.0 — "Champion."** Black + champion gold + checkered flag + speed red,
-reconciled directly to `assets/logos/pole-position-logo.png`.
+**v2.0.0 — "Midnight + Checkered."** Matches the live app at polepositionapp.com:
+midnight surfaces, gold, neon glow, and the checkered flag in six approved placements.
+v1.1.0 "Champion" (Saira, #E9B23A, #E00000) is retired; see git history.
 
 — Pole Position. Lights out. Lock in.

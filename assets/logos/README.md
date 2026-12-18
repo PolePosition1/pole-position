@@ -1,11 +1,7 @@
 # Logos
 
-**`pole-position-logo.png`** — the primary mark: a gold-edged checkered-flag "P"
-with red speed streaks. Source of the Champion palette. See `../../brand/logo.md`.
+- `wordmark-gold-silver.svg`: default wordmark (v2). Also `wordmark-white.svg`, `wordmark-black.svg`.
+- `favicon.svg`: app icon, gold "P" on Midnight.
+- `pole-position-logo.png`: the v1 checkered "P" mark. Reference only; not used in product UI under v2.
 
-To build next (hand the PNG + logo.md to Claude Design and drop results here):
-- `pole-position-mark.svg`            (vectorized icon mark)
-- `pole-position-lockup-horizontal.svg`  (mark + "POLE POSITION" in Saira 800)
-- `pole-position-lockup-stacked.svg`
-- `pole-position-mark-white.svg` / `-black.svg`  (single-color)
-- PNG exports at 1024 / 512 / 192 / 48 / 16 px for icons & favicons.
+See `../../brand/logo.md`.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Pole Position">
+  <title>Pole Position favicon (derived)</title>
+  <defs><path id="P" transform="translate(7.6,28.5) scale(0.0363,-0.0363)" d="M46 688H283Q358 688 396.5 662.0Q435 636 448.5 586.0Q462 536 462 450Q462 369 449.5 319.0Q437 269 398.5 240.5Q360 212 283 212H206V0H46ZM242 348Q271 348 282.0 354.0Q293 360 297.0 380.0Q301 400 301 450Q301 500 297.5 520.0Q294 540 282.5 546.0Q271 552 243 552H206V348Z"/></defs>
+  <rect width="32" height="32" rx="6" fill="#05060A"/>
+  <rect x="0.5" y="0.5" width="31" height="31" rx="5.5" fill="none" stroke="url(#edge)" stroke-width="1"/>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2BD6" stop-opacity="0.85"/><stop offset="1" stop-color="#00E7FF" stop-opacity="0.85"/></linearGradient>
+  <use href="#P" fill="#D6A84F"/>
+</svg>

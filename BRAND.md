@@ -11,13 +11,13 @@ on brand.
 ---
 
 ## The idea in one paragraph
-Pole Position is a **championship you compete inside.** It lives on racing black
-and is built from its own logo: **champion gold** (winning / pole / P1), the
-**black-and-white checkered flag** (the finish, the grid, the texture), and
-**speed red** (motion and urgency). The AI model is your rival — it has already
-locked its picks and it's waiting for you to fall short. The brand's job is to
-make calling the grid feel like skill, adrenaline, and bragging rights — never
-gambling.
+Pole Position is a **championship you compete inside, at night.** It lives on
+**midnight** surfaces, with **gold** for the win (pole / P1 / the primary action),
+the **black-and-white checkered flag** as its signature (the finish, the grid),
+and **electric magenta/cyan neon** as light, never paint. The AI model is your rival:
+it has already sealed its call and it's waiting for you to fall short. The brand's
+job is to make calling the podium feel like skill, adrenaline and bragging rights,
+never gambling.
 
 ## What's in this folder
 | File | What it covers |
@@ -37,21 +37,22 @@ gambling.
 | `_inspiration-local/` | Mood board for creative angles. **Local only — not committed (driver/team IP).** |
 
 ## The five fixed points (don't drift)
-1. **Black canvas.** Lights Out `#0B0D12` is home. Everything sits on it.
-2. **Gold is the win.** `#E9B23A` = champion / pole / P1 / primary action. Earned, never everywhere.
-3. **The checkered flag is the texture.** Straight from the logo — the brand's signature device.
-4. **Numbers are mono and tabular.** Scores and leaderboards never jitter.
-5. **The model is the rival, and it's skill not gambling.** No bet/odds/wager — ever.
+1. **Midnight canvas.** `#05060A` is home. Cards are Panel `#101525`.
+2. **Gold is the win.** `#D6A84F` = pole / P1 / primary action. Earned, never everywhere.
+3. **The checkered flag is the signature.** Top and bottom page bands, hero edge, the lock-in strip, the P1 row, the flag icon. Only those places.
+4. **Neon is light, not paint.** Magenta and cyan as glows and hairlines only.
+5. **Numbers are mono and tabular; the model is the rival; skill, not gambling.** No bet/odds/wager, ever.
 
 ## Relationship to WhiskeyRiverMedia
 Pole Position is **its own brand**, not a WRM sub-brand. Both use gold, so keep them
 distinct: WRM is **antique/mustard gold + AMG teal + carbon**, Playfair luxury type.
-Pole Position is a **brighter champion gold + checkered flag + speed red**, Saira sport
-type, **no teal**. The checkered-flag motif and the brighter gold are the separators.
+Pole Position is **midnight + checkered flag + gold + electric neon**, Rajdhani
+type. The checkered flag and the neon glow are the separators. Cyan in PP is
+electric light only; never pair PP gold with a muted teal.
 
 ## Versioning
-Tokens are versioned in `tokens.json` (`v1.1.0` — Champion system, derived from the
-logo). When a core value changes, bump the version and update `tokens.css` +
+Tokens are versioned in `tokens.json` (`v2.0.0`, "Midnight + Checkered", matched
+to the live app). When a core value changes, bump the version and update `tokens.css` +
 `tailwind.preset.js` in the same commit so the three never drift apart.
 
 — *Pole Position. Lights out. Lock in.*

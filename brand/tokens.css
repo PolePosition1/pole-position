@@ -1,55 +1,56 @@
 /* ============================================================
    POLE POSITION — DESIGN TOKENS (CSS Custom Properties)
-   v1.1.0  ·  "Champion" system  ·  Source of truth: brand/tokens.json
+   v2.0.0  ·  "Midnight + Checkered"  ·  Source of truth: brand/tokens.json
    ------------------------------------------------------------
-   Derived directly from the Pole Position logo: champion gold +
-   checkered flag + speed red, on racing black. Change a value
-   here and you re-skin everything.
+   Midnight surfaces, gold as the win, magenta/cyan neon kept to
+   glows and hairlines, checkered flag as the signature motif.
+   Matches the live app (tailwind.config.ts + app/globals.css).
    ============================================================ */
 
 :root {
   /* ---- Surfaces ---- */
-  --pp-lights-out: #0B0D12;   /* primary background */
-  --pp-carbon:     #15171E;   /* cards, sheets, nav */
-  --pp-pit-wall:   #1F222B;   /* inputs, hover fills */
-  --pp-line:       #2C313C;   /* borders, dividers */
+  --pp-midnight:   #05060A;   /* page background */
+  --pp-pitlane:    #0B0F17;   /* secondary surface */
+  --pp-panel:      #101525;   /* cards, rows, slots */
+  --pp-panel-soft: #151B2B;   /* hover, inset */
+  --pp-border:     #252C40;   /* borders, dividers */
 
   /* ---- Checkered flag (signature motif) ---- */
-  --pp-flag-white: #FFFFFF;
+  --pp-flag-white: #F4F7FB;
   --pp-flag-black: #0A0A0A;
 
-  /* ---- Champion Gold (signature) ---- */
-  --pp-gold-200: #FFE6A8;   /* highlight / gold text on dark */
-  --pp-gold-400: #F4CB6A;
-  --pp-gold-500: #E9B23A;   /* PRIMARY brand — champion / pole / P1 */
-  --pp-gold-700: #B8780F;   /* bronze shadow / pressed */
-  --pp-gold-900: #3D2A07;   /* subtle tinted fills */
+  /* ---- Gold (the win) ---- */
+  --pp-gold-200: #F2D383;
+  --pp-gold-500: #D6A84F;   /* PRIMARY */
+  --pp-gold-700: #8D6424;
 
-  /* ---- Speed Red (accent / lock / danger / the model) ---- */
-  --pp-red-400:    #FF5A4D;
-  --pp-red-500:    #E00000;
-  --pp-red-700:    #A60000;
-  --pp-red-orange: #FF3B00;  /* speed-gradient endpoint only */
+  /* ---- Neon (glows and hairlines only) ---- */
+  --pp-magenta: #FF2BD6;
+  --pp-cyan:    #00E7FF;
 
-  /* ---- Go Green (functional success / correct only) ---- */
-  --pp-green-400:  #5CFFA8;
-  --pp-green-500:  #00E676;
-  --pp-green-700:  #00B85E;
+  /* ---- Signals ---- */
+  --pp-danger:  #FF3B4A;    /* the model, lock, errors */
+  --pp-success: #40FFB0;    /* correct only */
 
   /* ---- Text ---- */
-  --pp-text:       #FFFFFF;   /* headlines, key numbers */
-  --pp-text-2:     #E8EAED;   /* body (Ghost) */
-  --pp-text-muted: #9AA3AF;   /* captions */
-  --pp-text-faint: #5A626E;   /* labels / disabled — large only */
+  --pp-text:        #F4F7FB;
+  --pp-text-chrome: #C7CDD8;
+  --pp-text-muted:  #8B95AA;
+  --pp-wordmark-silver: #EDEFF3;
 
-  /* ---- Gradients ---- */
-  --pp-grad-gold:  linear-gradient(135deg, #FFE6A8 0%, #E9B23A 45%, #B8780F 100%);
-  --pp-grad-speed: linear-gradient(135deg, #FF3B00 0%, #E00000 100%);
+  /* ---- Gradients & pattern ---- */
+  --pp-grad-gold: linear-gradient(135deg, #F2D383 0%, #D6A84F 48%, #8D6424 100%);
+  --pp-grad-card: linear-gradient(180deg, rgba(16,21,37,0.96), rgba(11,15,23,0.94));
+  --pp-grad-hairline: linear-gradient(90deg, rgba(255,43,214,0.6), rgba(214,168,79,0.7), rgba(0,231,255,0.6));
+  --pp-grad-page:
+    radial-gradient(circle at 20% 0%, rgba(255,43,214,0.14), transparent 32%),
+    radial-gradient(circle at 90% 10%, rgba(0,231,255,0.12), transparent 34%),
+    linear-gradient(180deg, #05060A 0%, #080A12 100%);
 
   /* ---- Type families ---- */
-  --pp-font-display: "Saira", system-ui, sans-serif;
+  --pp-font-display: "Rajdhani", system-ui, sans-serif;
   --pp-font-body:    "Inter", system-ui, sans-serif;
-  --pp-font-mono:    "JetBrains Mono", ui-monospace, monospace;
+  --pp-font-mono:    "IBM Plex Mono", ui-monospace, monospace;
 
   /* ---- Spacing (4px base) ---- */
   --pp-space-1: 4px;   --pp-space-2: 8px;   --pp-space-3: 12px;
@@ -58,36 +59,50 @@
   --pp-space-16: 64px; --pp-space-20: 80px;
 
   /* ---- Radius ---- */
-  --pp-radius-sm: 6px;  --pp-radius-md: 10px; --pp-radius-lg: 16px;
-  --pp-radius-xl: 24px; --pp-radius-pill: 9999px;
+  --pp-radius-sm: 8px; --pp-radius-md: 12px;
+  --pp-radius-card: 24px; --pp-radius-pill: 9999px;
 
   /* ---- Elevation ---- */
-  --pp-elev-1: 0 1px 2px rgba(0,0,0,0.40);
-  --pp-elev-2: 0 4px 12px rgba(0,0,0,0.50);
-  --pp-glow-gold: 0 0 24px rgba(233,178,58,0.40);
-  --pp-glow-red:  0 0 20px rgba(224,0,0,0.32);
+  --pp-shadow-card: 0 18px 60px rgba(0,0,0,0.45);
+  --pp-glow-gold:   0 0 26px rgba(214,168,79,0.26);
+  --pp-glow-cyan:   0 0 24px rgba(0,231,255,0.28);
 }
 
 /* ---- Font loading (Google Fonts) ----
-   @import url('https://fonts.googleapis.com/css2?family=Saira:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+   @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 */
 
 /* ---- Base helpers (optional starting point) ---- */
 body {
-  background: var(--pp-lights-out);
-  color: var(--pp-text-2);
+  background: var(--pp-grad-page);
+  background-color: var(--pp-midnight);
+  color: var(--pp-text);
   font-family: var(--pp-font-body);
   font-size: 16px;
   line-height: 1.55;
 }
-h1, h2, h3 { font-family: var(--pp-font-display); color: var(--pp-text); }
+h1, h2, h3 { font-family: var(--pp-font-display); font-weight: 700; }
 .pp-data, .pp-score, .pp-timer {
   font-family: var(--pp-font-mono);
   font-variant-numeric: tabular-nums;
 }
 .pp-label {
   font-family: var(--pp-font-mono);
-  font-size: 12px; font-weight: 600;
-  text-transform: uppercase; letter-spacing: 0.08em;
+  font-size: 12px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.12em;
   color: var(--pp-text-muted);
+}
+
+/* ---- Checkered flag (decorative: always aria-hidden) ---- */
+.pp-checker {
+  background: repeating-conic-gradient(var(--pp-flag-black) 0 25%, var(--pp-flag-white) 0 50%)
+    0 0 / var(--pp-checker, 8px) var(--pp-checker, 8px);
+}
+.pp-checker-fade-x {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 30%, #000 70%, transparent);
+}
+.pp-checker-fade-right {
+  -webkit-mask-image: linear-gradient(100deg, transparent 10%, #000 85%);
+          mask-image: linear-gradient(100deg, transparent 10%, #000 85%);
 }
